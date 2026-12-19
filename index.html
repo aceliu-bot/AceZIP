@@ -43,13 +43,13 @@
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="status-dot"></span>版本 <span data-latest-version>1.8.5</span> 现已发布</div>
+          <div class="eyebrow"><span class="status-dot"></span>版本 <span data-latest-version>1.8.6</span> 现已发布</div>
           <h1>轻巧、干净的<br><span class="gradient-text">压缩与解压工具</span></h1>
           <p class="lead">AceZIP 使用官方 7-Zip 引擎，支持 7z、ZIP、RAR、TAR、GZ、BZ2、XZ、ISO 等常见格式。界面简洁、启动迅速，右键即可完成压缩和解压。</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-large" href="#download">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 21h14"/></svg>
-              下载 AceZIP <span data-latest-version>1.8.5</span>
+              下载 AceZIP <span data-latest-version>1.8.6</span>
             </a>
             <a class="btn btn-soft btn-large" href="#features">了解功能</a>
           </div>
@@ -163,11 +163,11 @@
         <div class="download-panel">
           <div class="download-grid">
             <div class="download-copy">
-              <div class="download-eyebrow"><span class="status-dot light"></span>AceZIP <span data-latest-version>1.8.5</span> · 稳定版</div>
+              <div class="download-eyebrow"><span class="status-dot light"></span>AceZIP <span data-latest-version>1.8.6</span> · 稳定版</div>
               <h2>下载 AceZIP</h2>
               <p>下载完整发布包，解压后即可使用。主程序、安装程序、卸载程序、7-Zip 引擎、格式图标和使用说明都在同一个文件夹中。</p>
               <div class="download-actions">
-                <a class="btn btn-light btn-large" href="downloads/AceZIP-1.8.5.zip" data-latest-zip-link download>
+                <a class="btn btn-light btn-large" href="downloads/AceZIP-1.8.6.zip" data-latest-zip-link download>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 21h14"/></svg>
                   下载完整包（ZIP）
                 </a>
@@ -187,7 +187,7 @@
             <aside class="download-side">
               <h3>安装方法</h3>
               <ol class="steps">
-                <li>下载并解压 <strong data-latest-zip>AceZIP-1.8.5.zip</strong></li>
+                <li>下载并解压 <strong data-latest-zip>AceZIP-1.8.6.zip</strong></li>
                 <li>双击 <strong>安装 Install.exe</strong> 完成安装</li>
                 <li>安装后即可从桌面、开始菜单或右键菜单使用</li>
               </ol>
@@ -202,26 +202,26 @@
       <div class="container">
         <div class="section-head center">
           <div class="kicker">更新内容</div>
-          <h2 class="section-title">AceZIP 1.8.5 更新</h2>
-          <p class="section-desc">软件与网页的拉片方向完全统一，所有图标均与网页 Logo 保持同一朝向。</p>
+          <h2 class="section-title">AceZIP 1.8.6 更新</h2>
+          <p class="section-desc">修复覆盖升级后资源管理器仍显示旧图标缓存的问题，压缩文件图标与网页 Logo 真正保持一致。</p>
         </div>
         <div class="release-grid">
           <article class="release-card release-main">
             <div class="release-head">
-              <span class="version-badge">v1.8.5</span>
-              <h3>拉片方向全平台统一</h3>
+              <span class="version-badge">v1.8.6</span>
+              <h3>资源管理器图标缓存已修复</h3>
             </div>
             <ul class="check-list">
-              <li>修正 1.8.4 中软件位图图标与网页 SVG Logo 拉片方向相反的问题：橙色拉片统一由铆钉向右下方斜垂，与网页版 Logo 完全同向。</li>
-              <li>主程序、关于窗口、安装/卸载程序、18 个压缩文件图标，以及网页 favicon 与位图 Logo 全部重新生成。</li>
-              <li>下拉菜单焕新、圆角悬停、手绘矢量小图标与右侧对齐快捷键等 1.8.4 改进全部保留。</li>
-              <li>已安装 1.8.2 或更新版本的用户可以直接在软件内检查新版本并升级。</li>
+              <li>1.8.5 的图标文件方向已正确，但覆盖安装仍沿用固定路径，Windows 资源管理器会按路径复用旧图标缓存。1.8.6 将文件关联图标安装到带版本号的目录，让新图标成为新的缓存项。</li>
+              <li>升级时自动清理旧版 <code>Icons\*.ico</code> 与旧版本图标目录，并通知 Shell 刷新图标图像、目录和关联缓存。</li>
+              <li>卸载时完整清理 <code>Icons</code> 目录及其版本化子目录。</li>
+              <li>全部 18 个压缩文件图标仍与网页 Logo 同向：橙色拉片位于滑块上方，由圆形铆钉向右下方斜垂。</li>
             </ul>
           </article>
           <div class="release-side">
             <article class="release-card">
-              <h4>1.8.4 主要更新</h4>
-              <p>下拉菜单与右键菜单全面升级：圆角卡片、手绘矢量小图标、分组细线及悬停高亮；拉片改为叠在滑块上方并以圆形铆钉连接。</p>
+              <h4>1.8.5 主要更新</h4>
+              <p>修正软件位图图标与网页 SVG Logo 的拉片方向，全部官方图标统一由铆钉向右下方斜垂。</p>
             </article>
             <article class="release-card">
               <h4>系统要求</h4>
@@ -288,12 +288,12 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <span>© 2026 Ace · AceZIP <span data-latest-version>1.8.5</span></span>
+      <span>© 2026 Ace · AceZIP <span data-latest-version>1.8.6</span></span>
       <span>7-Zip 是 Igor Pavlov 的商标；官方 7-Zip 按 GNU LGPL 许可分发。</span>
     </div>
   </footer>
   <script>
-    // 让下载按钮和版本号指向 GitHub 最新 Release 的发布包；取不到时保留页面中的 1.8.5 链接。
+    // 让下载按钮和版本号指向 GitHub 最新 Release 的发布包；取不到时保留页面中的 1.8.6 链接。
     (function () {
       if (!window.fetch) return;
       function setAll(selector, value, kind) {
